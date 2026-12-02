@@ -14,3 +14,4 @@ Claim Type: Vehicle Accident
 Claim Amount: 75000
 Claim Status: Under Review
 Claim Verification: Mandatory
+Claim Approval: Manager Authorization Required
